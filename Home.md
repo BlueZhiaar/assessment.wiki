@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[こちら](https://github.com/BlueZhiaar/assessment/wiki/Result)
+[こちら](Result)
